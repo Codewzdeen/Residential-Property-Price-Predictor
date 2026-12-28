@@ -1,4 +1,3 @@
-:::writing{variant="document" id="63821"}
 # Residential Property Price Predictor
 
 ## Project Overview
